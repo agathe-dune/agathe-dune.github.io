@@ -33,9 +33,9 @@
   <nav aria-label="Navigation principale">
     <ul id="menu">
       <li><a href="#jeu">Jeu vidéo</a></li>
+      <li><a href="#dessin">Dessin</a></li>
       <li><a href="#3d">3D</a></li>
       <li><a href="#concept">Concept art</a></li>
-      <li><a href="#dessin">Dessin</a></li>
       <li><a href="#photo">Photo</a></li>
       <li><a href="#alternance" class="nav-accent">Alternance</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -77,7 +77,7 @@
   <div class="cards">
     <article class="card" data-project="oasis" data-reveal>
       <a class="card__link" href="#projet-oasis" data-sheet="oasis">
-        <span class="card__media card__media--cover"><img src="img/jeu/thumb/jeu-20-oasis-village.webp" width="600" height="336" loading="lazy" alt="Village isométrique autour d'une oasis, dans un désert orangé"></span>
+        <span class="card__media card__media--cover"><picture><source srcset="img/jeu/thumb/jeu-20-oasis-village.webp" media="(prefers-reduced-motion: reduce)"><img src="img/jeu/large/jeu-20-oasis-partie.gif" width="480" height="270" loading="lazy" alt="Village isométrique autour d'une oasis, une partie en cours"></picture></span>
         <h3 class="card__title">Oasis</h3>
         <span class="card__meta">Jeu de gestion en équipe · direction artistique</span>
       </a>
@@ -89,6 +89,7 @@
             <div><dt>Équipe</dt><dd>6 personnes</dd></div>
             <div><dt>Genre</dt><dd>Gestion narrative</dd></div>
             <div><dt>Outils</dt><dd>Aseprite, Unity</dd></div>
+            <div><dt>Jouer</dt><dd><a class="link" href="https://gusroquefort.itch.io/oasis" rel="noopener" target="_blank">itch.io</a></dd></div>
           </dl>
         </header>
         <ol class="process" data-gallery>
@@ -131,6 +132,45 @@
         </ol>
       </template>
     </article>
+    <article class="card" data-project="catmydia" data-reveal>
+      <a class="card__link" href="#projet-catmydia" data-sheet="catmydia">
+        <span class="card__media card__media--cover"><img src="img/jeu/thumb/jeu-07-catmydia-aquarium.webp" width="576" height="720" loading="lazy" alt="Niveau de plateforme rose : un ver au bord d'un bassin de sucs verts"></span>
+        <h3 class="card__title">Catmydia</h3>
+        <span class="card__meta">Jeu de plateforme · tileset</span>
+      </a>
+      <template id="sheet-catmydia">
+        <header class="sheet__head">
+          <h2 class="sheet__title" id="sheet-title">Catmydia</h2>
+          <p class="sheet__lead">Un chat devient si obèse qu'il engloutit la Terre, et avec elle un ver solitaire bien décidé à ne pas se laisser digérer. Pour ce jeu de plateforme, j'ai dessiné le tileset de l'intérieur du chat : la chair, les pics, les sucs gastriques et les éléments du niveau. Le premier niveau est maintenant une grande carte d'un seul tenant, découpée en zones aux ambiances différentes (temple, lac acide, abysses, ventricule), avec ses habitants, ses herbes et lianes animées et ses plateformes fleurs. Un second niveau est en cours, et le jeu tourne aussi dans le navigateur et sur mobile.</p>
+          <dl class="sheet__meta">
+            <div><dt>Format</dt><dd>Cases de 32 px</dd></div>
+            <div><dt>Palette</dt><dd>48 couleurs</dd></div>
+            <div><dt>Moteur</dt><dd>Godot 4</dd></div>
+            <div><dt>Jouer</dt><dd><a class="link" href="https://gusroquefort.itch.io/catmydia" rel="noopener" target="_blank">itch.io</a></dd></div>
+          </dl>
+        </header>
+        <ol class="process process--wide" data-gallery>
+          <li><a href="img/jeu/large/jeu-11-catmydia-touriste.webp" data-zoom data-caption="Catmydia · la touriste"><img src="img/jeu/large/jeu-11-catmydia-touriste.webp" width="1920" height="1080" loading="lazy" alt="Une touriste au chapeau de paille, debout sur un bloc de chair"></a><p>La touriste</p></li>
+          <li><a href="img/jeu/large/jeu-12-catmydia-pichon.webp" data-zoom data-caption="Catmydia · Mme Pichon"><img src="img/jeu/large/jeu-12-catmydia-pichon.webp" width="1920" height="1080" loading="lazy" alt="Mme Pichon, en tablier blanc et bonnet rose, entre deux lianes"></a><p>Mme Pichon</p></li>
+          <li><a href="img/jeu/large/jeu-13-catmydia-bubulle.webp" data-zoom data-caption="Catmydia · Bubulle dans son bocal"><img src="img/jeu/large/jeu-13-catmydia-bubulle.webp" width="1920" height="1080" loading="lazy" alt="Un poisson rouge dans un bocal rond et vert"></a><p>Bubulle dans son bocal</p></li>
+          <li><a href="img/jeu/large/jeu-14-catmydia-plage.webp" data-zoom data-caption="Catmydia · une plage dans l'estomac"><img src="img/jeu/large/jeu-14-catmydia-plage.webp" width="1920" height="1080" loading="lazy" alt="Transats, glacière et guirlande lumineuse sur du sable, à l'intérieur du chat"></a><p>Une plage dans l'estomac</p></li>
+          <li><a href="img/jeu/large/jeu-15-catmydia-ennemis.webp" data-zoom data-caption="Catmydia · les ennemis et les pièces"><img src="img/jeu/large/jeu-15-catmydia-ennemis.webp" width="1920" height="1080" loading="lazy" alt="Petits ennemis bruns aux yeux ronds, une grosse boule rouge et des pièces dorées"></a><p>Les ennemis et les pièces</p></li>
+          <li><a href="img/jeu/large/jeu-16-catmydia-oeuf.webp" data-zoom data-caption="Catmydia · l'œuf de départ"><img src="img/jeu/large/jeu-16-catmydia-oeuf.webp" width="1920" height="1080" loading="lazy" alt="Un œuf rose posé sur une pile de coquilles blanches"></a><p>L'œuf de départ</p></li>
+          <li class="is-full is-small"><a href="img/jeu/large/jeu-10-catmydia-tileset.webp" data-zoom data-caption="Catmydia · tileset complet"><img src="img/jeu/large/jeu-10-catmydia-tileset.webp" width="1536" height="1152" loading="lazy" alt="Tileset complet : blocs de chair, pics, gouttes et organes"></a><p>Le tileset complet</p></li>
+        </ol>
+      </template>
+    </article>
+  </div>
+</section>
+
+<!-- ===== SECTION : DESSIN ===== -->
+<section class="section" id="dessin" aria-labelledby="t-dessin">
+  <header class="section__head" data-reveal>
+    <h2 id="t-dessin" class="section__title">Dessin</h2>
+    <p class="section__intro">Dès mon plus jeune âge, j'ai été entourée par l'art sous toutes ses formes. Chaque œuvre est une nouvelle aventure qui me permet de repousser mes limites.</p>
+  </header>
+
+  <div class="cards cards--solo">
     <article class="card" data-project="village" data-reveal>
       <a class="card__link" href="#projet-village" data-sheet="village">
         <span class="card__media card__media--cover"><img src="img/jeu/thumb/jeu-04-village-nuit.webp" width="960" height="540" loading="lazy" alt="Village de nuit en pixel art, lanternes et lapins lumineux"></span>
@@ -153,33 +193,67 @@
         </ol>
       </template>
     </article>
-    <article class="card" data-project="catmydia" data-reveal>
-      <a class="card__link" href="#projet-catmydia" data-sheet="catmydia">
-        <span class="card__media card__media--cover"><img src="img/jeu/thumb/jeu-07-catmydia-aquarium.webp" width="576" height="720" loading="lazy" alt="Niveau de plateforme rose : un ver au bord d'un bassin de sucs verts"></span>
-        <h3 class="card__title">Catmydia</h3>
-        <span class="card__meta">Jeu de plateforme · tileset</span>
-      </a>
-      <template id="sheet-catmydia">
-        <header class="sheet__head">
-          <h2 class="sheet__title" id="sheet-title">Catmydia</h2>
-          <p class="sheet__lead">Un chat devient si obèse qu'il engloutit la Terre, et avec elle un ver solitaire bien décidé à ne pas se laisser digérer. Pour ce jeu de plateforme, j'ai dessiné le tileset de l'intérieur du chat : la chair, les pics, les sucs gastriques et les éléments du niveau. Le premier niveau est maintenant une grande carte d'un seul tenant, découpée en zones aux ambiances différentes (temple, lac acide, abysses, ventricule), avec ses habitants, ses herbes et lianes animées et ses plateformes fleurs. Un second niveau est en cours, et le jeu tourne aussi dans le navigateur et sur mobile.</p>
-          <dl class="sheet__meta">
-            <div><dt>Format</dt><dd>Cases de 32 px</dd></div>
-            <div><dt>Palette</dt><dd>48 couleurs</dd></div>
-            <div><dt>Moteur</dt><dd>Godot 4</dd></div>
-          </dl>
-        </header>
-        <ol class="process process--wide" data-gallery>
-          <li><a href="img/jeu/large/jeu-11-catmydia-touriste.webp" data-zoom data-caption="Catmydia · la touriste"><img src="img/jeu/large/jeu-11-catmydia-touriste.webp" width="1920" height="1080" loading="lazy" alt="Une touriste au chapeau de paille, debout sur un bloc de chair"></a><p>La touriste</p></li>
-          <li><a href="img/jeu/large/jeu-12-catmydia-pichon.webp" data-zoom data-caption="Catmydia · Mme Pichon"><img src="img/jeu/large/jeu-12-catmydia-pichon.webp" width="1920" height="1080" loading="lazy" alt="Mme Pichon, en tablier blanc et bonnet rose, entre deux lianes"></a><p>Mme Pichon</p></li>
-          <li><a href="img/jeu/large/jeu-13-catmydia-bubulle.webp" data-zoom data-caption="Catmydia · Bubulle dans son bocal"><img src="img/jeu/large/jeu-13-catmydia-bubulle.webp" width="1920" height="1080" loading="lazy" alt="Un poisson rouge dans un bocal rond et vert"></a><p>Bubulle dans son bocal</p></li>
-          <li><a href="img/jeu/large/jeu-14-catmydia-plage.webp" data-zoom data-caption="Catmydia · une plage dans l'estomac"><img src="img/jeu/large/jeu-14-catmydia-plage.webp" width="1920" height="1080" loading="lazy" alt="Transats, glacière et guirlande lumineuse sur du sable, à l'intérieur du chat"></a><p>Une plage dans l'estomac</p></li>
-          <li><a href="img/jeu/large/jeu-15-catmydia-ennemis.webp" data-zoom data-caption="Catmydia · les ennemis et les pièces"><img src="img/jeu/large/jeu-15-catmydia-ennemis.webp" width="1920" height="1080" loading="lazy" alt="Petits ennemis bruns aux yeux ronds, une grosse boule rouge et des pièces dorées"></a><p>Les ennemis et les pièces</p></li>
-          <li><a href="img/jeu/large/jeu-16-catmydia-oeuf.webp" data-zoom data-caption="Catmydia · l'œuf de départ"><img src="img/jeu/large/jeu-16-catmydia-oeuf.webp" width="1920" height="1080" loading="lazy" alt="Un œuf rose posé sur une pile de coquilles blanches"></a><p>L'œuf de départ</p></li>
-          <li class="is-full is-small"><a href="img/jeu/large/jeu-10-catmydia-tileset.webp" data-zoom data-caption="Catmydia · tileset complet"><img src="img/jeu/large/jeu-10-catmydia-tileset.webp" width="1536" height="1152" loading="lazy" alt="Tileset complet : blocs de chair, pics, gouttes et organes"></a><p>Le tileset complet</p></li>
-        </ol>
-      </template>
-    </article>
+  </div>
+
+  <div class="wall" data-gallery>
+    <figure class="piece" data-project="rose-parfum" data-reveal>
+      <a href="img/dessin/large/dessin-07-rose-parfum.webp" data-zoom data-caption="Alice Albarn · portrait, illustration numérique"><img src="img/dessin/thumb/dessin-07-rose-parfum.webp" width="640" height="905" loading="lazy" alt="Alice Albarn : jeune femme aux tresses brunes, yeux fermés, une rose et un flacon de parfum près du visage"></a>
+      <figcaption><strong>Alice Albarn</strong> Portrait · illustration numérique</figcaption>
+    </figure>
+    <figure class="piece" data-project="sieste" data-reveal>
+      <a href="img/dessin/large/dessin-08-sieste.webp" data-zoom data-caption="La sieste · illustration numérique"><img src="img/dessin/thumb/dessin-08-sieste.webp" width="640" height="905" loading="lazy" alt="Deux personnages endormis enlacés, sous une lumière rouge sombre"></a>
+      <figcaption><strong>La sieste</strong> Illustration numérique</figcaption>
+    </figure>
+    <figure class="piece" data-project="ruelle" data-reveal>
+      <a href="img/dessin/large/dessin-09-ruelle.webp" data-zoom data-caption="Promenade dans la ruelle · illustration numérique"><img src="img/dessin/thumb/dessin-09-ruelle.webp" width="640" height="905" loading="lazy" alt="Petite fille aux yeux verts qui court dans une ruelle de boutiques"></a>
+      <figcaption><strong>Promenade dans la ruelle</strong> Illustration numérique</figcaption>
+    </figure>
+    <figure class="piece" data-project="dans-l-herbe" data-reveal>
+      <a href="img/dessin/large/dessin-10-dans-l-herbe.webp" data-zoom data-caption="Dans l'herbe · illustration numérique"><img src="img/dessin/thumb/dessin-10-dans-l-herbe.webp" width="640" height="905" loading="lazy" alt="Deux visages allongés tête-bêche dans l'herbe, un baladeur entre eux"></a>
+      <figcaption><strong>Dans l'herbe</strong> Illustration numérique</figcaption>
+    </figure>
+    <figure class="piece" data-project="desert" data-reveal>
+      <a href="img/dessin/large/dessin-11-desert.webp" data-zoom data-caption="Akari et Aiko dans le désert · scène avec décor, illustration numérique"><img src="img/dessin/thumb/dessin-11-desert.webp" width="640" height="905" loading="lazy" alt="Akari et Aiko : femme en robe rouge et enfant en bleu devant des rochers orangés"><img class="piece__sketch" src="img/dessin/thumb/dessin-12-desert-recherche.webp" width="640" height="905" loading="lazy" alt=""></a>
+      <a href="img/dessin/large/dessin-12-desert-recherche.webp" data-zoom data-caption="Akari et Aiko dans le désert · recherche de personnage" hidden><img src="img/dessin/thumb/dessin-12-desert-recherche.webp" width="640" height="905" loading="lazy" alt="Akari et Aiko : étude en pied de la femme en robe rouge, avec sa référence en voxels et la silhouette de l'enfant"></a>
+      <figcaption><strong>Akari et Aiko dans le désert</strong> Scène avec décor · illustration numérique · au survol, la recherche de personnage</figcaption>
+    </figure>
+    <figure class="piece" data-project="nuages" data-reveal>
+      <a href="img/dessin/large/dessin-13-nuages.webp" data-zoom data-caption="Rai · contre-plongée, illustration numérique"><img src="img/dessin/thumb/dessin-13-nuages.webp" width="640" height="905" loading="lazy" alt="Rai : personnage aux lunettes relevées, vu en contre-plongée sur un ciel bleu nuit"></a>
+      <figcaption><strong>Rai</strong> Contre-plongée · illustration numérique</figcaption>
+    </figure>
+    <figure class="piece" data-project="balai" data-reveal>
+      <a href="img/dessin/large/dessin-14-balai.webp" data-zoom data-caption="Alice Albarn · personnage en action, illustration numérique"><img src="img/dessin/thumb/dessin-14-balai.webp" width="640" height="905" loading="lazy" alt="Alice Albarn : joueuse en tenue rouge et or, longues tresses, assise sur un balai en plein ciel"></a>
+      <figcaption><strong>Alice Albarn</strong> Personnage en action · illustration numérique</figcaption>
+    </figure>
+    <figure class="piece" data-project="losange" data-reveal>
+      <a href="img/dessin/large/dessin-15-losange.webp" data-zoom data-caption="Koharu · portrait, illustration numérique"><img src="img/dessin/thumb/dessin-15-losange.webp" width="640" height="905" loading="lazy" alt="Koharu : femme aux cheveux verts accoudée à une créature, dans un losange orange"></a>
+      <figcaption><strong>Koharu</strong> Portrait · illustration numérique</figcaption>
+    </figure>
+    <figure class="piece" data-project="croquis" data-reveal>
+      <a href="img/dessin/large/dessin-01-croquis-modele-vivant.webp" data-zoom data-caption="Croquis modèle vivant · encre de Chine, poses de 3 minutes, A3, 2025"><img src="img/dessin/large/dessin-01-croquis-modele-vivant.webp" width="467" height="726" loading="lazy" alt="Croquis rapides de corps en mouvement à l'encre noire"></a>
+      <figcaption><strong>Croquis modèle vivant</strong> Encre de Chine, poses de 3 min · A3 · 2025</figcaption>
+    </figure>
+    <figure class="piece" data-project="livres" data-reveal>
+      <a href="img/dessin/large/dessin-03-livres-gouache.webp" data-zoom data-caption="Livres · gouache sur Canson grand format, 2026"><img src="img/dessin/large/dessin-03-livres-gouache.webp" width="618" height="412" loading="lazy" alt="Pile de livres anciens peinte à la gouache"></a>
+      <figcaption><strong>Livres</strong> Gouache sur Canson grand format · 2026</figcaption>
+    </figure>
+    <figure class="piece" data-project="vinyle" data-reveal>
+      <a href="img/dessin/large/dessin-05-vinyle-recto.webp" data-zoom data-caption="Vinyle, recto · pochette pour La symphonie des éclairs de Zaho de Sagazan, Photoshop, 2024"><img src="img/dessin/large/dessin-05-vinyle-recto.webp" width="598" height="604" loading="lazy" alt="Pochette de vinyle : fusée autour d'une planète rouge dans l'espace"></a>
+      <figcaption><strong>Vinyle, recto</strong> Recréer la pochette d'une artiste en gardant son énergie · Photoshop · 2024</figcaption>
+    </figure>
+    <figure class="piece" data-project="insectes" data-reveal>
+      <a href="img/dessin/large/dessin-02-alphabet-insectes.webp" data-zoom data-caption="Alphabet insectes · stylo BIC bleu sur carte à gratter, 2025"><img src="img/dessin/large/dessin-02-alphabet-insectes.webp" width="454" height="605" loading="lazy" alt="Quatre lettres ornées formées d'insectes, au stylo"></a>
+      <figcaption><strong>Alphabet insectes</strong> Stylo BIC bleu, carte à gratter coupée en 4 · 2025</figcaption>
+    </figure>
+    <figure class="piece" data-project="labyrinthe" data-reveal>
+      <a href="img/dessin/large/dessin-04-labyrinthe.webp" data-zoom data-caption="Labyrinthe · crayon à papier sur Canson grainé A4, 2024"><img src="img/dessin/large/dessin-04-labyrinthe.webp" width="605" height="454" loading="lazy" alt="Mot labyrinthe en lettres géométriques au crayon"></a>
+      <figcaption><strong>Labyrinthe</strong> Crayon à papier sur Canson grainé · A4 · 2024</figcaption>
+    </figure>
+    <figure class="piece" data-reveal>
+      <a href="img/dessin/large/dessin-06-vinyle-verso.webp" data-zoom data-caption="Vinyle, verso · liste des titres, Photoshop, 2024"><img src="img/dessin/large/dessin-06-vinyle-verso.webp" width="590" height="596" loading="lazy" alt="Verso de pochette : visage turquoise et liste des titres"></a>
+      <figcaption><strong>Vinyle, verso</strong> Illustration et liste des titres · Photoshop · 2024</figcaption>
+    </figure>
+    <figure class="doodle doodle--dessin" aria-hidden="true" data-reveal><img src="img/lineart/fleurs-pot.webp" width="356" height="572" alt="" loading="lazy"></figure>
   </div>
 </section>
 
@@ -365,42 +439,6 @@
       </div>
     </li>
   </ol>
-</section>
-
-<!-- ===== SECTION : DESSIN ===== -->
-<section class="section" id="dessin" aria-labelledby="t-dessin">
-  <header class="section__head" data-reveal>
-    <h2 id="t-dessin" class="section__title">Dessin</h2>
-    <p class="section__intro">Dès mon plus jeune âge, j'ai été entourée par l'art sous toutes ses formes. Chaque œuvre est une nouvelle aventure qui me permet de repousser mes limites.</p>
-  </header>
-
-  <div class="wall" data-gallery>
-    <figure class="piece" data-project="croquis" data-reveal>
-      <a href="img/dessin/large/dessin-01-croquis-modele-vivant.webp" data-zoom data-caption="Croquis modèle vivant · encre de Chine, poses de 3 minutes, A3, 2025"><img src="img/dessin/large/dessin-01-croquis-modele-vivant.webp" width="467" height="726" loading="lazy" alt="Croquis rapides de corps en mouvement à l'encre noire"></a>
-      <figcaption><strong>Croquis modèle vivant</strong> Encre de Chine, poses de 3 min · A3 · 2025</figcaption>
-    </figure>
-    <figure class="piece" data-project="livres" data-reveal>
-      <a href="img/dessin/large/dessin-03-livres-gouache.webp" data-zoom data-caption="Livres · gouache sur Canson grand format, 2026"><img src="img/dessin/large/dessin-03-livres-gouache.webp" width="618" height="412" loading="lazy" alt="Pile de livres anciens peinte à la gouache"></a>
-      <figcaption><strong>Livres</strong> Gouache sur Canson grand format · 2026</figcaption>
-    </figure>
-    <figure class="piece" data-project="vinyle" data-reveal>
-      <a href="img/dessin/large/dessin-05-vinyle-recto.webp" data-zoom data-caption="Vinyle, recto · pochette pour La symphonie des éclairs de Zaho de Sagazan, Photoshop, 2024"><img src="img/dessin/large/dessin-05-vinyle-recto.webp" width="598" height="604" loading="lazy" alt="Pochette de vinyle : fusée autour d'une planète rouge dans l'espace"></a>
-      <figcaption><strong>Vinyle, recto</strong> Recréer la pochette d'une artiste en gardant son énergie · Photoshop · 2024</figcaption>
-    </figure>
-    <figure class="piece" data-project="insectes" data-reveal>
-      <a href="img/dessin/large/dessin-02-alphabet-insectes.webp" data-zoom data-caption="Alphabet insectes · stylo BIC bleu sur carte à gratter, 2025"><img src="img/dessin/large/dessin-02-alphabet-insectes.webp" width="454" height="605" loading="lazy" alt="Quatre lettres ornées formées d'insectes, au stylo"></a>
-      <figcaption><strong>Alphabet insectes</strong> Stylo BIC bleu, carte à gratter coupée en 4 · 2025</figcaption>
-    </figure>
-    <figure class="piece" data-project="labyrinthe" data-reveal>
-      <a href="img/dessin/large/dessin-04-labyrinthe.webp" data-zoom data-caption="Labyrinthe · crayon à papier sur Canson grainé A4, 2024"><img src="img/dessin/large/dessin-04-labyrinthe.webp" width="605" height="454" loading="lazy" alt="Mot labyrinthe en lettres géométriques au crayon"></a>
-      <figcaption><strong>Labyrinthe</strong> Crayon à papier sur Canson grainé · A4 · 2024</figcaption>
-    </figure>
-    <figure class="piece" data-reveal>
-      <a href="img/dessin/large/dessin-06-vinyle-verso.webp" data-zoom data-caption="Vinyle, verso · liste des titres, Photoshop, 2024"><img src="img/dessin/large/dessin-06-vinyle-verso.webp" width="590" height="596" loading="lazy" alt="Verso de pochette : visage turquoise et liste des titres"></a>
-      <figcaption><strong>Vinyle, verso</strong> Illustration et liste des titres · Photoshop · 2024</figcaption>
-    </figure>
-    <figure class="doodle doodle--dessin" aria-hidden="true" data-reveal><img src="img/lineart/fleurs-pot.webp" width="356" height="572" alt="" loading="lazy"></figure>
-  </div>
 </section>
 
 <!-- ===== SECTION : PHOTO ===== -->
