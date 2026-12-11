@@ -18,7 +18,7 @@
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="fonts/familjen-grotesk-500.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/style.css?v=4">
   <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -206,6 +206,81 @@
         </ol>
       </template>
     </article>
+    <article class="card" data-project="colliers" data-reveal>
+      <a class="card__link" href="#projet-colliers" data-sheet="colliers">
+        <span class="card__media"><img src="img/3d/thumb/3d-23-colliers.webp" width="1218" height="1141" loading="lazy" alt="Quatre colliers en voxels : lune, soleil, turquoise et cuivre"></span>
+        <h3 class="card__title">Colliers</h3>
+        <span class="card__meta">Accessoires de personnage · Blockbench</span>
+      </a>
+      <template id="sheet-colliers">
+        <header class="sheet__head">
+          <h2 class="sheet__title" id="sheet-title">Colliers</h2>
+          <p class="sheet__lead">Quatre colliers à porter par un personnage, chacun avec son pendentif : une lune bleue, un soleil doré, une pierre turquoise et une pièce cuivrée.</p>
+          <dl class="sheet__meta">
+            <div><dt>Modèles</dt><dd>4</dd></div>
+            <div><dt>Texture</dt><dd>256 à 512 px</dd></div>
+            <div><dt>Outil</dt><dd>Blockbench</dd></div>
+          </dl>
+        </header>
+        <div class="stages">
+          <figure>
+          <div class="feature__stage">
+          <model-viewer src="models/collier-lune.glb" alt="Collier Lune en voxels, modèle 3D interactif" camera-orbit="180deg 75deg auto" camera-controls auto-rotate interaction-prompt="none" shadow-intensity="0.6" shadow-softness="1"></model-viewer>
+          </div>
+          <figcaption>Collier Lune</figcaption>
+          </figure>
+          <figure>
+          <div class="feature__stage">
+          <model-viewer src="models/collier-soleil.glb" alt="Collier Soleil en voxels, modèle 3D interactif" camera-orbit="180deg 75deg auto" camera-controls auto-rotate interaction-prompt="none" shadow-intensity="0.6" shadow-softness="1"></model-viewer>
+          </div>
+          <figcaption>Collier Soleil</figcaption>
+          </figure>
+          <figure>
+          <div class="feature__stage">
+          <model-viewer src="models/collier-turquoise.glb" alt="Collier Turquoise en voxels, modèle 3D interactif" camera-orbit="180deg 75deg auto" camera-controls auto-rotate interaction-prompt="none" shadow-intensity="0.6" shadow-softness="1"></model-viewer>
+          </div>
+          <figcaption>Collier Turquoise</figcaption>
+          </figure>
+          <figure>
+          <div class="feature__stage">
+          <model-viewer src="models/collier-cuivre.glb" alt="Collier Cuivre en voxels, modèle 3D interactif" camera-orbit="180deg 75deg auto" camera-controls auto-rotate interaction-prompt="none" shadow-intensity="0.6" shadow-softness="1"></model-viewer>
+          </div>
+          <figcaption>Collier Cuivre</figcaption>
+          </figure>
+        </div>
+        <ol class="process" data-gallery>
+          <li><a href="img/3d/large/3d-24-collier-lune-maillage.webp" data-zoom data-caption="Collier Lune · maillage"><img src="img/3d/large/3d-24-collier-lune-maillage.webp" width="700" height="612" loading="lazy" alt="Maillage du collier lune, vue de face"></a><p>Lune, maillage</p></li>
+          <li><a href="img/3d/large/3d-25-collier-soleil-maillage.webp" data-zoom data-caption="Collier Soleil · maillage"><img src="img/3d/large/3d-25-collier-soleil-maillage.webp" width="681" height="700" loading="lazy" alt="Maillage du collier soleil, vue de face"></a><p>Soleil, maillage</p></li>
+          <li><a href="img/3d/large/3d-26-collier-turquoise-maillage.webp" data-zoom data-caption="Collier Turquoise · maillage"><img src="img/3d/large/3d-26-collier-turquoise-maillage.webp" width="700" height="456" loading="lazy" alt="Maillage du collier turquoise, vue de face"></a><p>Turquoise, maillage</p></li>
+          <li><a href="img/3d/large/3d-27-collier-cuivre-maillage.webp" data-zoom data-caption="Collier Cuivre · maillage"><img src="img/3d/large/3d-27-collier-cuivre-maillage.webp" width="700" height="567" loading="lazy" alt="Maillage du collier cuivre, vue de face"></a><p>Cuivre, maillage</p></li>
+        </ol>
+      </template>
+    </article>
+    <article class="card" data-project="balle" data-reveal>
+      <a class="card__link" href="#projet-balle" data-sheet="balle">
+        <span class="card__media"><img src="img/3d/thumb/3d-28-balle-familier.webp" width="648" height="700" loading="lazy" alt="Balle rouge et or couverte d'empreintes de pattes, en voxels"></span>
+        <h3 class="card__title">Balle pour familier</h3>
+        <span class="card__meta">Objet de jeu · Blockbench</span>
+      </a>
+      <template id="sheet-balle">
+        <header class="sheet__head">
+          <h2 class="sheet__title" id="sheet-title">Balle pour familier</h2>
+          <p class="sheet__lead">Une balle rouge et or, décorée d'empreintes de pattes et d'os.</p>
+          <dl class="sheet__meta">
+            <div><dt>Texture</dt><dd>256 × 256 px</dd></div>
+            <div><dt>Outil</dt><dd>Blockbench</dd></div>
+          </dl>
+        </header>
+        <div class="feature__stage feature__stage--sheet">
+          <model-viewer src="models/balle-familier.glb" alt="Balle pour familier en voxels, modèle 3D interactif" camera-orbit="35deg 68deg auto" camera-controls auto-rotate interaction-prompt="none" shadow-intensity="0.6" shadow-softness="1"></model-viewer>
+          <p class="feature__hint" aria-hidden="true">Glissez pour tourner · pincez pour zoomer</p>
+        </div>
+        <ol class="process" data-gallery>
+          <li><a href="img/3d/large/3d-28-balle-familier.webp" data-zoom data-caption="Balle pour familier · rendu"><img src="img/3d/large/3d-28-balle-familier.webp" width="648" height="700" loading="lazy" alt="Rendu de la balle rouge et or"></a><p>Rendu</p></li>
+          <li><a href="img/3d/large/3d-29-balle-familier-maillage.webp" data-zoom data-caption="Balle pour familier · maillage"><img src="img/3d/large/3d-29-balle-familier-maillage.webp" width="648" height="700" loading="lazy" alt="Maillage de la balle"></a><p>Maillage</p></li>
+        </ol>
+      </template>
+    </article>
     <article class="card" data-project="pingouin" data-reveal>
       <a class="card__link" href="#projet-pingouin" data-sheet="pingouin">
         <span class="card__media"><img src="img/3d/thumb/3d-12-pingouin.webp" width="307" height="423" loading="lazy" alt="Pingouin en voxels"></span>
@@ -302,7 +377,7 @@
         </ol>
       </template>
     </article>
-    <article class="card card--wide" data-project="unity" data-reveal>
+    <article class="card" data-project="unity" data-reveal>
       <a class="card__link" href="#projet-unity" data-sheet="unity">
         <span class="card__media card__media--cover"><img src="img/3d/thumb/3d-18-unity-map-village.webp" width="698" height="432" loading="lazy" alt="Village western au pied d'un canyon, modélisé dans Unity"></span>
         <h3 class="card__title">Unity Map</h3>
