@@ -183,11 +183,25 @@ function show(i) {
   boxImg.classList.add("is-loading");
   boxImg.onload = () => boxImg.classList.remove("is-loading");
   boxImg.src = a.href;
+  if (a.dataset.sketch) new Image().src = a.dataset.sketch;
   boxImg.alt = a.querySelector("img").alt;
   box.querySelector(".lb-caption").textContent = a.dataset.caption;
   box.querySelector(".lb-count").textContent = items.length > 1 ? `${index + 1} / ${items.length}` : "";
   box.querySelectorAll(".lb-prev, .lb-next").forEach(b => (b.hidden = items.length < 2));
 }
+/* Croquis préparatoire : au survol de l'image agrandie, au toucher sur mobile */
+function showSketch(on) {
+  const a = items[index];
+  if (a?.dataset.sketch) boxImg.src = on ? a.dataset.sketch : a.href;
+}
+let pointer = "mouse";
+boxImg.addEventListener("pointerdown", e => (pointer = e.pointerType));
+boxImg.addEventListener("pointerenter", e => e.pointerType === "mouse" && showSketch(true));
+boxImg.addEventListener("pointerleave", e => e.pointerType === "mouse" && showSketch(false));
+boxImg.addEventListener("click", () => {
+  if (pointer !== "mouse") showSketch(!boxImg.getAttribute("src").endsWith(items[index].dataset.sketch));
+});
+
 document.addEventListener("click", e => {
   const a = e.target.closest("a[data-zoom]");
   if (!a) return;
